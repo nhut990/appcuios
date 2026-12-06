@@ -20,6 +20,9 @@
     .versions { display: none; margin-top: 8px; }
     .version { background: rgba(255,255,255,0.15); border-radius: 7px; padding: 7px 9px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; }
     .version .ver-icon { width: 24px; height: 24px; object-fit: contain; border-radius: 6px; background: #fff; margin-right: 8px; vertical-align: middle; box-shadow: 0 2px 8px #0003; }
+    .ipa-info { display: block; color: #c5e1a5; font-size: 0.88em; margin-top: 3px; }
+    .version > div { min-width: 0; padding-right: 8px; }
+    .version .btn { flex-shrink: 0; }
     .btn { background: #64b5f6; color: #000; border: none; border-radius: 7px; padding: 4px 10px; cursor: pointer; font-weight: bold; font-size: 0.97em; transition: background 0.15s; }
     .btn:active { background: #43a047; color: #fff; }
     .btn:hover { background: #90caf9; }
@@ -68,27 +71,27 @@
         name: "11. Messenger",
         icon: "https://github.com/nhut990/files/releases/download/V2.0-icon/Messenger.jpg",
         versions: [
-          { version: "15.0", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger15.plist" },
-          { version: "53.0", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger53.plist" },
-          { version: "84.0", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger84.plist" },
-          { version: "94.0", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger94.plist" },
-          { version: "126.0", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/messenger.plist" },
-          { version: "236.0", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger236.plist" },
-          { version: "300.0", ios: "iOS 10.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/1messenger.plist" },
-          { version: "373.0", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger373.plist" },
-          { version: "425.0", ios: "iOS 12.4 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger425.plist" },
-          { version: "467.0.0", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Messenger_467.0.0.plist" },
-          { version: "501.1.0", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger501.plist" },
-          { version: "545.0.0", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Messenger_545.0.0.plist" },
-          { version: "588.0.0", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Messenger_588.0.0.plist" }
+          { version: "15.0", size: "40.7 MB", date: "24/10/2014", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger15.plist" },
+          { version: "53.0", size: "89.5 MB", date: "09/01/2016", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger53.plist" },
+          { version: "84.0", size: "122.0 MB", date: "15/08/2016", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger84.plist" },
+          { version: "94.0", size: "139.9 MB", date: "25/10/2016", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger94.plist" },
+          { version: "126.0", size: "158.8 MB", date: "08/07/2017", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/messenger.plist" },
+          { version: "236.0", size: "198.0 MB", date: "09/10/2019", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger236.plist" },
+          { version: "300.0", size: "111.0 MB", date: "12/02/2021", ios: "iOS 10.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/1messenger.plist" },
+          { version: "373.0", size: "61.9 MB", date: "08/08/2022", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger373.plist" },
+          { version: "425.0", size: "69.7 MB", date: "05/09/2023", ios: "iOS 12.4 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger425.plist" },
+          { version: "467.0.0", size: "94.0 MB", date: "16/07/2024", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Messenger_467.0.0.plist" },
+          { version: "501.1.0", size: "96.5 MB", date: "01/04/2025", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Messenger501.plist" },
+          { version: "545.0.0", size: "141.6 MB", date: "20/01/2026", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Messenger_545.0.0.plist" },
+          { version: "588.0.0", size: "223.4 MB", date: "14/11/2026", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Messenger_588.0.0.plist" }
         ]
       },
       {
         name: "12. Rổ Team (Xem Phim)",
         icon: "https://github.com/nhut990/files/releases/download/V2.0-icon/Roteam.jpg",
         versions: [
-          { version: "1.0.4", ios: "iOS 15.6 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Ro.team.plist" },
-          { version: "1.0.5", ios: "iOS 15.6 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/1Ro.team.plist" }
+          { version: "1.0.4", size: "68.0 MB", date: "13/10/2025", ios: "iOS 15.6 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Ro.team.plist" },
+          { version: "1.0.5", size: "68.0 MB", date: "13/10/2025", ios: "iOS 15.6 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/1Ro.team.plist" }
         ],
         extra: {
           name: "QR kích hoạt Rổ Team",
@@ -100,106 +103,105 @@
         name: "13. Chord.AI",
         icon: "https://github.com/nhut990/files/releases/download/V2.0-icon/Chord.AI.jpg",
         versions: [
-          { version: "1.4.1", ios: "iOS 12.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Chord.AI.plist" },
-          { version: "1.9.3", ios: "iOS 13.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Chord.AI2.plist" },
-          { version: "2.1.4", ios: "iOS 13.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Chord.AI3.plist" },
-          { version: "2.3", ios: "iOS 14.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Chord.AI4.plist" },
-          { version: "3.1.4", ios: "iOS 14.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Chord.AI5.plist" }
+          { version: "1.4.1", size: "28.6 MB", date: "22/05/2020", ios: "iOS 12.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Chord.AI.plist" },
+          { version: "1.9.3", size: "60.6 MB", date: "06/08/2021", ios: "iOS 13.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Chord.AI2.plist" },
+          { version: "2.1.4", size: "55.4 MB", date: "30/10/2021", ios: "iOS 13.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Chord.AI3.plist" },
+          { version: "2.3", size: "112.3 MB", date: "07/02/2022", ios: "iOS 14.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Chord.AI4.plist" }
         ]
       },
       {
         name: "14. GarageBand",
         icon: "https://github.com/nhut990/files/releases/download/V2.0-icon/GarageBand.jpg",
         versions: [
-          { version: "1.0.0", ios: "iOS 4.2 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband.plist" },
-          { version: "1.1", ios: "iOS 4.3 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband1.plist" },
-          { version: "2.0.3", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband2.plist" },
-          { version: "2.1", ios: "iOS 9.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband5.plist" },
-          { version: "2.3.7", ios: "iOS 12.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband4.plist" },
-          { version: "2.3.15", ios: "iOS 17.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband6.plist" },
-          { version: "2.3.18", ios: "iOS 26.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plist3/GarageBand.2.3.18.plist" },
-          { version: "2.3.20", ios: "iOS 27.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plist3/GarageBand_2.3.20.plist" }
+          { version: "1.0.0", size: "369.5 MB", date: "04/03/2011", ios: "iOS 4.2 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband.plist" },
+          { version: "1.1", size: "501.5 MB", date: "27/10/2011", ios: "iOS 4.3 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband1.plist" },
+          { version: "2.0.3", size: "594.0 MB", date: "24/09/2014", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband2.plist" },
+          { version: "2.1", size: "1039.5 MB", date: "08/01/2016", ios: "iOS 9.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband5.plist" },
+          { version: "2.3.7", size: "1363.2 MB", date: "05/11/2018", ios: "iOS 12.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband4.plist" },
+          { version: "2.3.15", size: "1291.2 MB", date: "14/09/2023", ios: "iOS 17.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/garageband6.plist" },
+          { version: "2.3.18", size: "1383.7 MB", date: "24/10/2025", ios: "iOS 26.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plist3/GarageBand.2.3.18.plist" },
+          { version: "2.3.20", size: "1388.0 MB", date: "16/10/2026", ios: "iOS 27.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plist3/GarageBand_2.3.20.plist" }
         ]
       },
       {
         name: "15. Gmail",
         icon: "https://github.com/nhut990/files/releases/download/V2.0-icon/Gmail.jpg",
         versions: [
-          { version: "5.0.170703", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Gmail.plist" },
-          { version: "5.0.170730", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail.5.0.170730.plist" },
-          { version: "5.0.171104", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail.5.0.171104.plist" },
-          { version: "5.0.180225", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Gmail1.plist" },
-          { version: "5.0.180813", ios: "iOS 10.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail5.0.180813.plist" },
-          { version: "5.0.190113", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail5.0.190113.plist" },
-          { version: "6.0.190324", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Gmail2.plist" },
-          { version: "6.0.200112", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail.6.0.200112.plist" },
-          { version: "6.0.210221", ios: "iOS 12.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail.6.0.210221.plist" },
-          { version: "6.0.211101", ios: "iOS 12.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail6.0.211101.plist" },
-          { version: "6.0.221002", ios: "iOS 14.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail6.0.221002.plist" },
-          { version: "6.0.230903", ios: "iOS 15.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail6.0.230903.plist" },
-          { version: "6.0.240908", ios: "iOS 15.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail6.0.240908.plist" },
-          { version: "6.0.250427", ios: "iOS 16.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail6.0.250427.plist" },
-          { version: "6.0.250825", ios: "iOS 16.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Gmail_6.0.250825.plist" },
-          { version: "6.0.260302", ios: "iOS 17.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Gmail_6.0.260302.plist" }
+          { version: "5.0.170703", size: "121.0 MB", date: "24/07/2017", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Gmail.plist" },
+          { version: "5.0.170730", size: "117.7 MB", date: "15/08/2017", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail.5.0.170730.plist" },
+          { version: "5.0.171104", size: "126.6 MB", date: "15/11/2017", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail.5.0.171104.plist" },
+          { version: "5.0.180225", size: "134.1 MB", date: "13/03/2018", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Gmail1.plist" },
+          { version: "5.0.180813", size: "141.8 MB", date: "24/08/2018", ios: "iOS 10.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail5.0.180813.plist" },
+          { version: "5.0.190113", size: "106.2 MB", date: "30/01/2019", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail5.0.190113.plist" },
+          { version: "6.0.190324", size: "109.3 MB", date: "09/04/2019", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Gmail2.plist" },
+          { version: "6.0.200112", size: "106.4 MB", date: "27/01/2020", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail.6.0.200112.plist" },
+          { version: "6.0.210221", size: "179.4 MB", date: "10/03/2021", ios: "iOS 12.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail.6.0.210221.plist" },
+          { version: "6.0.211101", size: "195.0 MB", date: "16/11/2021", ios: "iOS 12.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail6.0.211101.plist" },
+          { version: "6.0.221002", size: "222.8 MB", date: "14/10/2022", ios: "iOS 14.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail6.0.221002.plist" },
+          { version: "6.0.230903", size: "256.9 MB", date: "20/09/2023", ios: "iOS 15.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail6.0.230903.plist" },
+          { version: "6.0.240908", size: "327.0 MB", date: "16/09/2024", ios: "iOS 15.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail6.0.240908.plist" },
+          { version: "6.0.250427", size: "361.1 MB", date: "02/05/2025", ios: "iOS 16.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/Gmail6.0.250427.plist" },
+          { version: "6.0.250825", size: "383.7 MB", date: "29/08/2025", ios: "iOS 16.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Gmail_6.0.250825.plist" },
+          { version: "6.0.260302", size: "423.4 MB", date: "06/03/2026", ios: "iOS 17.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Gmail_6.0.260302.plist" }
         ]
       },
       {
         name: "16. Lịch Vạn Niên",
         icon: "https://github.com/nhut990/files/releases/download/V2.0-icon/Lichvannien.png",
         versions: [
-          { version: "1.1.3", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Lichvannien.plist" },
-          { version: "1.1.27", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Lichvannien2.plist" },
-          { version: "1.4.3", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Lichvannien3.plist" }
+          { version: "1.1.3", size: "17.5 MB", date: "07/01/2018", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Lichvannien.plist" },
+          { version: "1.1.27", size: "40.7 MB", date: "08/04/2022", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Lichvannien2.plist" },
+          { version: "1.4.3", size: "32.8 MB", date: "13/01/2024", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Lichvannien3.plist" }
         ]
       },
       {
         name: "17. Máy Tính++",
         icon: "https://github.com/nhut990/files/releases/download/V2.0-icon/Maytinh.plus.jpg",
         versions: [
-          { version: "1.2", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Maytinh_plus.plist" },
-          { version: "1.9", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Maytinh_plus1.plist" },
-          { version: "2.4.1", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Maytinh_plus2.plist" },
-          { version: "3.7", ios: "iOS 13.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Maytinh_plus3.plist" }
+          { version: "1.2", size: "10.1 MB", date: "13/06/2019", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Maytinh_plus.plist" },
+          { version: "1.9", size: "10.3 MB", date: "20/10/2019", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Maytinh_plus1.plist" },
+          { version: "2.4.1", size: "4.0 MB", date: "14/07/2020", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Maytinh_plus2.plist" },
+          { version: "3.7", size: "22.5 MB", date: "19/08/2021", ios: "iOS 13.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Maytinh_plus3.plist" }
         ]
       },
       {
         name: "18. Pureit",
         icon: "https://github.com/nhut990/files/releases/download/V2.0-icon/Pureit.jpg",
         versions: [
-          { version: "1.2.1", ios: "iOS 12.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Pureit.plist" },
-          { version: "1.2.3", ios: "iOS 12.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Pureit2.plist" }
+          { version: "1.2.1", size: "75.2 MB", date: "10/03/2023", ios: "iOS 12.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Pureit.plist" },
+          { version: "1.2.3", size: "73.7 MB", date: "28/03/2023", ios: "iOS 12.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_TEST.plist/Pureit2.plist" }
         ]
       },
       {
         name: "19. YouTube",
         icon: "https://github.com/nhut990/files/releases/download/V2.0-icon/Youtube.jpg",
         versions: [
-          { version: "11.03.16", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/youtube.plist" },
-          { version: "12.25.13", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/YouTube.12.25.13.plist" },
-          { version: "13.40.7", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/YouTube.13.40.7.plist" },
-          { version: "14.33.2", ios: "iOS 10.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/youtube1.plist" },
-          { version: "15.32.3", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/YouTube.15.32.3.plist" },
-          { version: "17.03.3", ios: "iOS 12.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/YouTube.17.03.3.plist" },
-          { version: "18.13.4", ios: "iOS 14.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/youtube2.plist" },
-          { version: "19.49.3", ios: "iOS 15.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/YouTube.19.49.3.plist" },
-          { version: "20.10.4", ios: "iOS 15.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/youtube4.plist" }
+          { version: "11.03.16", size: "39.0 MB", date: "29/01/2016", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/youtube.plist" },
+          { version: "12.25.13", size: "78.6 MB", date: "29/06/2017", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/YouTube.12.25.13.plist" },
+          { version: "13.40.7", size: "148.8 MB", date: "10/10/2018", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/YouTube.13.40.7.plist" },
+          { version: "14.33.2", size: "180.5 MB", date: "15/08/2019", ios: "iOS 10.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/youtube1.plist" },
+          { version: "15.32.3", size: "134.9 MB", date: "06/08/2020", ios: "iOS 11.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/YouTube.15.32.3.plist" },
+          { version: "17.03.3", size: "147.1 MB", date: "27/01/2022", ios: "iOS 12.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/YouTube.17.03.3.plist" },
+          { version: "18.13.4", size: "169.6 MB", date: "03/04/2023", ios: "iOS 14.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/youtube2.plist" },
+          { version: "19.49.3", size: "191.9 MB", date: "06/12/2024", ios: "iOS 15.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/YouTube.19.49.3.plist" },
+          { version: "20.10.4", size: "194.7 MB", date: "11/03/2025", ios: "iOS 15.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/youtube4.plist" }
         ]
       },
       {
         name: "20. Zalo",
         icon: "https://github.com/nhut990/files/releases/download/V2.0-icon/Zalo.jpg",
         versions: [
-          { version: "3.3", ios: "iOS 4.3 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo.plist" },
-          { version: "5.5", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo1.plist" },
-          { version: "190302", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo2.plist" },
-          { version: "200701", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo3.plist" },
-          { version: "221102", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo5.plist" },
-          { version: "240902", ios: "iOS 12.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo6.plist" },
-          { version: "251001", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo7.plist" },
-          { version: "250502.1", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Zalo_250502.1.plist" },
-          { version: "251201", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Zalo_251201.plist" },
-          { version: "260701.1", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Zalo_260701.1.plist" },
-          { version: "261201", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Zalo_261201.plist" }
+          { version: "3.3", size: "23.8 MB", date: "03/10/2013", ios: "iOS 4.3 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo.plist" },
+          { version: "5.5", size: "64.6 MB", date: "30/07/2016", ios: "iOS 7.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo1.plist" },
+          { version: "190302", size: "174.4 MB", date: "02/04/2019", ios: "iOS 8.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo2.plist" },
+          { version: "200701", size: "197.6 MB", date: "02/07/2020", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo3.plist" },
+          { version: "221102", size: "273.6 MB", date: "06/12/2022", ios: "iOS 9.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo5.plist" },
+          { version: "240902", size: "207.8 MB", date: "25/09/2024", ios: "iOS 12.0 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo6.plist" },
+          { version: "251001", size: "188.6 MB", date: "07/10/2025", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/v1.0_test.plis2/zalo7.plist" },
+          { version: "250502.1", size: "183.0 MB", date: "29/05/2025", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Zalo_250502.1.plist" },
+          { version: "251201", size: "195.4 MB", date: "08/12/2025", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Zalo_251201.plist" },
+          { version: "260701.1", size: "226.1 MB", date: "23/07/2026", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Zalo_260701.1.plist" },
+          { version: "261201", size: "245.7 MB", date: "27/11/2026", ios: "iOS 15.1 or later", link: "itms-services://?action=download-manifest&url=https://github.com/nhut990/files/releases/download/V1_plist4/Zalo_261201.plist" }
         ]
       }
     ];
@@ -234,6 +236,7 @@
         versionsHtml += '<div class="version">' +
             '<div><img src="' + app.icon + '" alt="icon" class="ver-icon"> Phiên bản <b>' + v.version + '</b>' +
             (v.ios ? '<br><span style="color:#90caf9;font-size:0.98em;font-weight:400;">' + v.ios + '</span>' : '') +
+            (v.size ? '<span class="ipa-info">📦 Dung lượng: ' + v.size + '</span><span class="ipa-info">📅 Ngày build: ' + v.date + '</span>' : '') +
             '</div>' +
             '<button class="btn" onclick="install(\'' + v.link + '\')">Cài đặt</button>' +
           '</div>';

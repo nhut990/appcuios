@@ -68,46 +68,17 @@
     @keyframes blink2 { from { color: #64b5f6; text-shadow: 0 0 10px #64b5f699; } to { color: #ff5555; text-shadow: 0 0 10px #ff555599; } }
     .note-app-id { text-align: center; color: #bbb; font-size: 1.04em; margin: 24px 0 0 0; font-style: italic; letter-spacing: 0.5px; user-select: none; }
     @media (max-width: 700px) { .container { max-width: 98vw; } .app { max-width: 98vw; } .footer { font-size: 1em; } .back-home { font-size: 0.98em; } .page2-link { font-size: 0.98em; } }
-    .paging-row {
-      display: flex;
-      justify-content: center;
-      align-items: flex-end;
-      gap: 32px;
-      margin-bottom: 18px;
-      margin-top: 18px;
-    }
-    .paging-link {
-      padding: 8px 18px;
-      background: #fff2;
-      color: #64b5f6;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 1.08em;
-      box-shadow: 0 2px 8px #0006;
-      transition: background 0.18s, color 0.18s;
-      position: relative;
-      z-index: 1;
-    }
-    .paging-link:hover {
-      background: #64b5f6;
-      color: #fff;
-    }
-    .paging-current {
-      padding: 13px 22px;
-      background: #ff5555;
-      color: #fff;
-      border-radius: 18px;
-      font-size: 1.3em;
-      font-weight: bold;
-      box-shadow: 0 4px 24px #ff555599, 0 2px 8px #0009;
-      position: relative;
-      top: -14px;
-      z-index: 2;
-      user-select: none;
-      pointer-events: none;
-      letter-spacing: 2px;
-    }
+    /* ===== Thanh chuyển trang (giao diện tối, dễ chạm) ===== */
+    .paging-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 14px; max-width: 440px; margin: 24px auto 18px; }
+    .paging-link { display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 8px 16px; border-radius: 16px; color: #cfe5ff; text-decoration: none; background: linear-gradient(160deg, rgba(255,255,255,0.11), rgba(255,255,255,0.04)); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 4px 14px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.08); transition: background 0.2s, border-color 0.2s, transform 0.15s; -webkit-tap-highlight-color: transparent; }
+    .paging-link.prev { grid-column: 1; justify-self: end; }
+    .paging-link.next { grid-column: 3; justify-self: start; }
+    .paging-link:hover { background: rgba(100,181,246,0.20); border-color: #64b5f6; transform: translateY(-1px); }
+    .paging-link:active { transform: scale(0.96); }
+    .pg-label { display: flex; flex-direction: column; line-height: 1.2; font-weight: 700; font-size: 1em; letter-spacing: 0.3px; }
+    .pg-label small { font-size: 0.74em; font-weight: 500; color: #8fb8e8; letter-spacing: 0.4px; }
+    .pg-arrow { font-size: 1.8em; line-height: 1; font-weight: 300; color: #64b5f6; margin-top: -3px; }
+    .paging-current { grid-column: 2; display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 50%; font-size: 1.45em; font-weight: 800; color: #fff; background: radial-gradient(circle at 30% 25%, #ff8a80, #ff5555 55%, #d63a3a); box-shadow: 0 0 0 4px rgba(255,85,85,0.18), 0 6px 22px rgba(255,85,85,0.45); user-select: none; pointer-events: none; }
   </style>
 </head>
 <body>
@@ -122,12 +93,11 @@
     </div>
   </div>
   <div class="footer">
-    <div class="paging-row">
-      <a class="paging-link" href="https://nhut990.github.io/appcuios/page2/">Trước (2)</a>
-      <span class="paging-current">3</span>
-      <a class="paging-link" href="https://nhut990.github.io/appcuios/page4/">Sau (4)</a>
-    </div>
-    <br>
+    <nav class="paging-row" aria-label="Chuyển trang">
+      <a class="paging-link prev" href="https://nhut990.github.io/appcuios/page2/"><span class="pg-arrow">‹</span><span class="pg-label">Trước<small>Trang 2</small></span></a>
+      <span class="paging-current" aria-current="page">3</span>
+      <a class="paging-link next" href="https://nhut990.github.io/appcuios/page4/"><span class="pg-label">Sau<small>Trang 4</small></span><span class="pg-arrow">›</span></a>
+    </nav>
     Created by <span class="blinker">Minh</span> <span class="blinker2">Nhut</span><br>
     &copy; 2025
   </div>

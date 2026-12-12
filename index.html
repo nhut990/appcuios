@@ -53,6 +53,17 @@
       .page2-link { font-size: 0.98em; }
       h1 { font-size: 1.35rem; }
     }
+    /* ===== Thanh chuyển trang (giao diện tối, dễ chạm) ===== */
+    .paging-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 14px; max-width: 440px; margin: 24px auto 18px; }
+    .paging-link { display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 8px 16px; border-radius: 16px; color: #cfe5ff; text-decoration: none; background: linear-gradient(160deg, rgba(255,255,255,0.11), rgba(255,255,255,0.04)); border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 4px 14px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.08); transition: background 0.2s, border-color 0.2s, transform 0.15s; -webkit-tap-highlight-color: transparent; }
+    .paging-link.prev { grid-column: 1; justify-self: end; }
+    .paging-link.next { grid-column: 3; justify-self: start; }
+    .paging-link:hover { background: rgba(100,181,246,0.20); border-color: #64b5f6; transform: translateY(-1px); }
+    .paging-link:active { transform: scale(0.96); }
+    .pg-label { display: flex; flex-direction: column; line-height: 1.2; font-weight: 700; font-size: 1em; letter-spacing: 0.3px; }
+    .pg-label small { font-size: 0.74em; font-weight: 500; color: #8fb8e8; letter-spacing: 0.4px; }
+    .pg-arrow { font-size: 1.8em; line-height: 1; font-weight: 300; color: #64b5f6; margin-top: -3px; }
+    .paging-current { grid-column: 2; display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 50%; font-size: 1.45em; font-weight: 800; color: #fff; background: radial-gradient(circle at 30% 25%, #ff8a80, #ff5555 55%, #d63a3a); box-shadow: 0 0 0 4px rgba(255,85,85,0.18), 0 6px 22px rgba(255,85,85,0.45); user-select: none; pointer-events: none; }
   </style>
 </head>
 <body>
@@ -67,8 +78,10 @@
     </div>
   </div>
   <div class="footer">
-    <a class="page2-link" href="https://nhut990.github.io/appcuios/page2/">Trang sau</a>
-    <br>
+    <nav class="paging-row" aria-label="Chuyển trang">
+      <span class="paging-current" aria-current="page">1</span>
+      <a class="paging-link next" href="https://nhut990.github.io/appcuios/page2/"><span class="pg-label">Sau<small>Trang 2</small></span><span class="pg-arrow">›</span></a>
+    </nav>
     <a class="back-home" href="https://nhut990.github.io/">← Quay về trang chủ</a>
     <br>
     Created by <span class="blinker">Minh</span> <span class="blinker2">Nhut</span><br>
